@@ -1,0 +1,5 @@
+.build/
+.swiftpm/
+SoundTap.app/
+SoundTap-v*-macOS.zip
+.DS_Store
